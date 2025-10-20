@@ -6,15 +6,7 @@
 extern "C" {
 #include <user_interface.h>
 }
-
-#define sda 5
-#define scl 14
-#define lpG 12
-#define lpB 13
-#define lpR 15
-#define aPin A0
-#define bPin 4
-#define DEBUG false
+#include "Common.h"
 
 Aht10Adv sensorAHT10;
 BMP085 sensorBMP180;

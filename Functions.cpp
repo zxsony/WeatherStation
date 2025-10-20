@@ -1,3 +1,6 @@
+#include "Functions.h"
+#include "Common.h"
+
 void printWeather (){
   //displaySSD1306.displayOn();
   displaySSD1306.clear();
